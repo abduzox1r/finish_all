@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<div style="text-align: center;">
+<h1>KITOB HAQIDA BATAFSIL MA`LUMOT</h1>
+    <p><b>nomi: </b><u>{{ book.nomi }}</u></p>
+    <p><b>muallifi: </b><u>{{ book.muallifi }}</u></p>
+    <p><b>narxi: </b><u>{{ book.narxi }}</u></p>
+    <p><b>pages: </b><u>{{ book.pages }}</u></p>
+
+</div>
+<a href="{% url 'home_page' %}"><button style="margin-top: 400px; margin-left: 150px">Orqaga</button></a>
+
+</body>
+</html>

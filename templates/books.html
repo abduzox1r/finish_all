@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kitoblar</title>
+</head>
+<body>
+<div style="text-align: center; margin-top: 150px;">
+    <h1>BARCHA KITOBLAR</h1>
+    {% for book in books %}
+        <h3 style=" margin: 0"><a href="{% url 'book_detail' book.id %}"><button style="border: 1px solid red">{{ book.nomi }}</button></a></h3><br>
+    {% endfor %}
+</div>
+</body>
+</html>
