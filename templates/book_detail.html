@@ -5,15 +5,16 @@
     <title>Title</title>
 </head>
 <body>
-<div style="text-align: center;">
-<h1>KITOB HAQIDA BATAFSIL MA`LUMOT</h1>
+<div style="text-align: center; margin-top: 150px;">
+<h1>KITOB HAQIDA BATAFSIL <span style="color: red">MA'LUMOT</span></h1>
     <p><b>nomi: </b><u>{{ book.nomi }}</u></p>
     <p><b>muallifi: </b><u>{{ book.muallifi }}</u></p>
     <p><b>narxi: </b><u>{{ book.narxi }}</u></p>
     <p><b>pages: </b><u>{{ book.pages }}</u></p>
 
-</div>
-<a href="{% url 'home_page' %}"><button style="margin-top: 400px; margin-left: 150px">Orqaga</button></a>
+    <a href="{% url 'books' %}"><button style="margin-top: 100px; border: 1px solid red">Orqaga</button></a>
+    <a href="{% url 'home_page' %}"><button style="margin-top: 100px; margin-left:50px; border: 1px solid red;">Asosiy menyu</button></a>
 
+</div>
 </body>
 </html>

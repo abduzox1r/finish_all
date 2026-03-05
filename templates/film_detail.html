@@ -1,0 +1,10 @@
+<div style="text-align: center; margin-top: 100px;">
+    <h1>FILM HAQIDA BATAFSIL MA'LUMOT</h1>
+    <h3>nomi: {{ film.nomi }}</h3>
+    <h3>muallifi: {{ film.mulallifi }}</h3>
+    <h3>chiqarilgan yili: {{ film.since_year }}</h3>
+    <h3>prosmotr: {{ film.prosmotr }}</h3>
+
+    <a href="{% url 'films' %}"><button style="margin-top:100px; margin-left: 1px;">Orqaga</button></a>
+    <a href="{% url 'home_page' %}"><button style="margin-top:100px; margin-left: 100px;">Asosiy Menyu</button></a>
+</div>

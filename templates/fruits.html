@@ -1,19 +1,14 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
-<div style="text-align: center;">
-<h1>FRUITS</h1>
-    <h2><p><b>Nomi: </b><u>{{fruits.nomi}}</u></p>
-    <p><b>rangi: </b><u>{{fruits.rangi}}</u></p>
-    <p><b>foydasi: </b><u>{{fruits.foydasi}}</u></p></h2>
-    <p><b>sanasi: </b><u>{{ fruits.sanasi}}</u></p></h2>
-
+<div style="text-align: center; margin-top: 150px; ">
+    <h1>BARCHA MEVALAR</h1>
+    <br>
+    {% for f in fruit %}
+        <h3 style="margin: 25px;">
+            <a href="{% url 'fruit_detail' f.id %}">
+                <button style="border: 1px solid red; cursor: pointer;">{{ f.nomi }}</button>
+            </a>
+        </h3>
+    {% endfor %}
+    <br>
+    <a href="{% url 'home_page' %}"><button style="border: 1px solid red; margin-top: 100px">Orqaga</button></a>
 </div>
-<a href="{% url 'home_page' %}"><button style="margin-top: 400px; margin-left: 150px">Orqaga</button></a>
 
-</body>
-</html>

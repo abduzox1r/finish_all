@@ -1,6 +1,7 @@
 from django.contrib import admin
 from .models import Cars, Books, Person, Films, Fruits
-# Register your models here.
+# Admin oynasi uchun
+
 
 admin.site.register(Cars)
 admin.site.register(Books)

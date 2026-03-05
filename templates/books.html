@@ -10,6 +10,7 @@
     {% for book in books %}
         <h3 style=" margin: 0"><a href="{% url 'book_detail' book.id %}"><button style="border: 1px solid red">{{ book.nomi }}</button></a></h3><br>
     {% endfor %}
+    <a href="{% url 'home_page' %}"><button style="margin-top: 60px; border: 1px solid red">Orqaga</button></a>
 </div>
 </body>
 </html>

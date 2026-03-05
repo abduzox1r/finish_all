@@ -1,19 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
-<div style="text-align: center;">
-<h1>FILMS</h1>
-    <h2><p><b>nomi:</b><u>{{ films.nomi }}</u></p>
-    <p><b>mualifi: </b><u>{{ films.muallifi}}</u></p>
-    <p><b>since_year: </b><u>{{ films.since_year }}</u></p></h2>
-    <p><b>prosmotr: </b><u>{{ films.prosmotr}}</u></p></h2>
-
+<div style="text-align: center; margin-top: 150px;">
+    <h1>BARCHA FILMLAR</h1>
+    {% for f in film %}
+        <h3>
+            <a href="{% url 'film_detail' f.id %}">
+                <button style="border: 1px solid red; cursor: pointer; margin-top: 10px;">{{ f.nomi }}</button>
+            </a>
+        </h3>
+    {% endfor %}
+    <br>
+    <a href="{% url 'home_page' %}"><button>Orqaga</button></a>
 </div>
-<a href="{% url 'home_page' %}"><button style="margin-top: 400px; margin-left: 150px">Orqaga</button></a>
-
-</body>
-</html>

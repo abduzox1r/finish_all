@@ -1,18 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
-<div style="text-align: center;">
-<h1>CARS</h1>
-    <p><b>model nomi: </b><u>{{ car.nomi }}</u></p>
-    <p><b>ranggi: </b><u>{{ car.color}}</u></p>
-    <p><b>narxi: </b><u>{{ car.narxi }}</u></p>
+<div style="text-align: center; margin-top: 150px;">
+    <h1>BARCHA MASHINALAR</h1>
+    {% for c in car %}
+        <h3 style="margin: 10px;">
+            <a href="{% url 'car_detail' c.id %}">
+                <button style="border: 1px solid red">{{ c.nomi }}</button>
+            </a>
+        </h3>
+    {% endfor %}
 
+    <a href="{% url 'home_page' %}"><button style=" margin-top: 50px; border: 2px solid bluue">Orqaga</button></a>
 </div>
-<a href="{% url 'home_page' %}"><button style="margin-top: 400px; margin-left: 150px">Orqaga</button></a>
-
-</body>
-</html>

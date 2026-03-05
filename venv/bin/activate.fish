@@ -33,7 +33,7 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV /home/fireplay/myfiles/original_django_5/venv
+set -gx VIRTUAL_ENV /home/abduzoxir/for_study/django_project_real/original_django5/venv
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/"bin $PATH
